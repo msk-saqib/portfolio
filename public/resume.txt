@@ -1,0 +1,25 @@
+SAQIB KHAN
+Full Stack Developer
+
+Email: hello@yourname.dev
+LinkedIn: https://linkedin.com/in/yourname
+GitHub: https://github.com/yourname
+
+SUMMARY
+Modern full stack developer focused on building fast, accessible, and polished web applications.
+
+SKILLS
+- JavaScript / TypeScript
+- React
+- Node.js
+- Express
+- MongoDB / PostgreSQL
+- Tailwind CSS / CSS Modules
+- Git / Figma / Vite
+
+EXPERIENCE
+- Senior Frontend Developer, Nova Labs
+- Full Stack Developer, PixelCraft Studio
+
+EDUCATION
+- B.S. in Computer Science

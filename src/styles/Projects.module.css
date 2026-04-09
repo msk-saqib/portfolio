@@ -1,0 +1,83 @@
+.projects {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.6rem;
+  border: 1px solid var(--surface-border);
+  border-radius: 1.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(200, 135, 116, 0.32);
+}
+
+.cardTop h3 {
+  margin: 0.35rem 0 0;
+}
+
+.projectType {
+  margin: 0;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-family: Arial, sans-serif;
+}
+
+.description {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+  font-family: Arial, sans-serif;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.tags span {
+  padding: 0.55rem 0.75rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.links a {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  border-bottom: 1px solid transparent;
+}
+
+.links a:hover {
+  border-color: var(--accent);
+}
+
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

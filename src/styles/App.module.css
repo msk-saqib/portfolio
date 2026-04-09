@@ -1,0 +1,29 @@
+.appShell {
+  position: relative;
+  overflow: hidden;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 35%),
+    linear-gradient(200deg, rgba(200, 135, 116, 0.06), transparent 45%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.mainContent {
+  width: min(calc(100% - 2rem), var(--max-width));
+  margin: 0 auto;
+  display: grid;
+  gap: 5.5rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .mainContent {
+    width: min(calc(100% - 3rem), var(--max-width));
+    gap: 7rem;
+  }
+}
