@@ -11,7 +11,7 @@ function Navbar({ links, theme, toggleTheme }) {
     <header className={styles.navbar}>
       <div className={styles.brandBlock}>
         <a href="#home" className={styles.brand}>
-          YN
+          SK
         </a>
         <span className={styles.brandLabel}>Saqib Khan</span>
       </div>
@@ -23,6 +23,7 @@ function Navbar({ links, theme, toggleTheme }) {
         aria-expanded={isOpen}
         onClick={() => setIsOpen((current) => !current)}
       >
+        <span />
         <span />
         <span />
       </button>

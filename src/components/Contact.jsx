@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import SectionHeading from './SectionHeading';
 import Reveal from './Reveal';
+import SocialLinks from './SocialLinks';
 import styles from '../styles/Contact.module.css';
 
 function Contact({ contact, onSubmit, status }) {
@@ -37,12 +38,12 @@ function Contact({ contact, onSubmit, status }) {
         <Reveal className={styles.infoCard}>
           <h3>Reach Out</h3>
           <a href={`mailto:${contact.email}`}>{contact.email}</a>
-          <a href={contact.linkedin} target="_blank" rel="noreferrer">
-            LinkedIn
-          </a>
-          <a href={contact.github} target="_blank" rel="noreferrer">
-            GitHub
-          </a>
+          <SocialLinks
+            links={contact.socialLinks}
+            className={styles.socialLinks}
+            iconClassName={styles.socialLink}
+            showLabels
+          />
           <a href="/resume.txt" download className={styles.resumeButton}>
             Download Resume
           </a>

@@ -35,36 +35,43 @@ export const portfolioData = {
   },
   projects: [
     {
+      title: 'KICKS Admin Dashboard',
+      description:
+        'Contributed to the admin experience for KICKS, a sports facility management platform focused on scheduling, bookings, payments, customer management, and day-to-day operational workflows.',
+      stack: ['React', 'Dashboard UI', 'Admin Panels', 'Product Development'],
+      demo: 'https://admin.kicks.co/',
+      demoLabel: 'Visit Platform',
+    },
+    {
+      title: 'PDMICell App',
+      description:
+        'Worked on the frontend for the PDMICell web application, helping shape a responsive product interface and connected user flows for platform operations.',
+      stack: ['React', 'Frontend Development', 'Responsive UI', 'Web App'],
+      demo: 'https://app.pdmicell.com/',
+      demoLabel: 'Visit Platform',
+    },
+    {
+      title: 'StarterSchool',
+      description:
+        'Worked on the development of an AI services marketplace using Next.js and React.js. The platform enables students to access AI services and resell them to end customers, with a strong focus on responsive UI development and frontend integration with backend APIs.',
+      stack: ['Next.js', 'React', 'JavaScript', 'API Integration'],
+      demo: 'https://www.starterschool.com/',
+      demoLabel: 'Visit Website',
+    },
+    {
+      title: '1000Farmacie',
+      description:
+        'Contributed to the frontend development of an e-commerce healthcare platform built with React.js and React Native. Implemented responsive product pages and reusable UI components for browsing and purchasing medical products, alongside a mobile app backed by Node.js and MySQL.',
+      stack: ['React', 'React Native', 'Node.js', 'MySQL'],
+      demo: 'https://www.1000farmacie.it/',
+      demoLabel: 'Visit Website',
+    },
+    {
       title: 'PulseBoard Analytics',
       description:
         'A SaaS analytics dashboard with role-based access, streaming metrics, and customizable data views for marketing teams.',
       stack: ['React', 'Node.js', 'PostgreSQL', 'Chart.js'],
-      github: 'https://github.com/yourname/pulseboard-analytics',
       demo: 'https://pulseboard-demo.vercel.app',
-    },
-    {
-      title: 'ShopSphere Commerce',
-      description:
-        'A modern ecommerce storefront with advanced filtering, Stripe checkout, inventory sync, and an admin CMS workflow.',
-      stack: ['React', 'Express', 'MongoDB', 'Stripe'],
-      github: 'https://github.com/yourname/shopsphere-commerce',
-      demo: 'https://shopsphere-demo.vercel.app',
-    },
-    {
-      title: 'TaskFlow Workspace',
-      description:
-        'A productivity platform for distributed teams featuring kanban boards, document sharing, and deadline automation.',
-      stack: ['React', 'Firebase', 'CSS Modules', 'Vite'],
-      github: 'https://github.com/yourname/taskflow-workspace',
-      demo: 'https://taskflow-workspace.netlify.app',
-    },
-    {
-      title: 'DevConnect API',
-      description:
-        'A backend-heavy networking platform with JWT auth, profile feeds, real-time notifications, and API-first design.',
-      stack: ['Node.js', 'Express', 'Redis', 'MongoDB'],
-      github: 'https://github.com/yourname/devconnect-api',
-      demo: 'https://devconnect-api-demo.onrender.com',
     },
   ],
   skillGroups: [
@@ -120,13 +127,15 @@ export const portfolioData = {
     },
   ],
   contact: {
-    email: 'hello@yourname.dev',
-    linkedin: 'https://linkedin.com/in/yourname',
-    github: 'https://github.com/yourname',
+    email: 'muhammadsaqibkhan575@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/msk-saqib/',
+    github: 'https://github.com/msk-saqib',
+    fiverr: 'https://www.fiverr.com/sellers/msk_saqib/',
     socialLinks: [
-      { label: 'GitHub', href: 'https://github.com/yourname' },
-      { label: 'LinkedIn', href: 'https://linkedin.com/in/yourname' },
-      { label: 'Email', href: 'mailto:hello@yourname.dev' },
+      { label: 'GitHub', href: 'https://github.com/msk-saqib' },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/msk-saqib/' },
+      { label: 'Fiverr', href: 'https://www.fiverr.com/sellers/msk_saqib/' },
+      { label: 'Email', href: 'mailto:muhammadsaqibkhan575@gmail.com' },
     ],
   },
 };

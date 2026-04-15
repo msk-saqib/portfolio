@@ -66,14 +66,32 @@
   flex-wrap: wrap;
 }
 
-.links a {
-  font-family: Arial, sans-serif;
+.iconLink {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--surface-border);
+  border-radius: 999px;
+  background: var(--surface-strong);
   color: var(--text);
-  border-bottom: 1px solid transparent;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
 }
 
-.links a:hover {
-  border-color: var(--accent);
+.iconLink svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.iconLink:hover,
+.iconLink:focus-visible {
+  color: var(--accent);
+  transform: translateY(-2px);
+  border-color: rgba(200, 135, 116, 0.32);
 }
 
 @media (min-width: 800px) {
