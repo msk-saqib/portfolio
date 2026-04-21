@@ -29,13 +29,14 @@ function Contact({ contact, onSubmit, status }) {
       <Reveal>
         <SectionHeading
           eyebrow="Contact"
-          title="Let’s build something ambitious together."
-          description="If you have a role, freelance project, or collaboration in mind, send a message and I’ll reply as soon as I can."
+          title="Let's build something ambitious together."
+          description="If you have a role, freelance project, or collaboration in mind, send a message and I'll reply as soon as I can."
         />
       </Reveal>
 
       <div className={styles.grid}>
         <Reveal className={styles.infoCard}>
+          <p className={styles.cardEyebrow}>Reach Out</p>
           <h3>Reach Out</h3>
           <a href={`mailto:${contact.email}`}>{contact.email}</a>
           <SocialLinks
@@ -50,6 +51,7 @@ function Contact({ contact, onSubmit, status }) {
         </Reveal>
 
         <Reveal className={styles.formCard}>
+          <p className={styles.cardEyebrow}>Quick Message</p>
           <form onSubmit={handleSubmit} className={styles.form}>
             <label>
               Name

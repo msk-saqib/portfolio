@@ -1,6 +1,6 @@
 .skills {
   display: grid;
-  gap: 2rem;
+  gap: 2.4rem;
 }
 
 .grid {
@@ -11,17 +11,17 @@
 .group {
   background: var(--surface);
   border: 1px solid var(--surface-border);
-  border-radius: 1.75rem;
-  padding: 1.6rem;
+  border-radius: 1.9rem;
+  padding: 1.75rem;
   box-shadow: var(--shadow);
 }
 
 .groupHeader {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: 1.4rem;
+  margin-bottom: 1.5rem;
 }
 
 .groupHeader h3,
@@ -29,9 +29,22 @@
   margin: 0;
 }
 
+.groupEyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.groupHeader h3 {
+  font-size: 2rem;
+}
+
 .groupHeader span {
   color: var(--muted);
-  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
 }
 
 .skillList {
@@ -48,7 +61,6 @@
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  font-family: Arial, sans-serif;
 }
 
 .skillMeta span:last-child {
@@ -58,7 +70,7 @@
 .track {
   height: 0.7rem;
   border-radius: 999px;
-  background: rgba(127, 127, 127, 0.15);
+  background: var(--ink-soft);
   overflow: hidden;
 }
 
@@ -66,7 +78,8 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.2);
 }
 
 @media (min-width: 900px) {

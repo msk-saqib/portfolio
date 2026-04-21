@@ -1,29 +1,44 @@
 .appShell {
   position: relative;
   overflow: hidden;
+  padding-bottom: 1rem;
 }
 
 .backdrop {
   position: fixed;
   inset: 0;
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 35%),
-    linear-gradient(200deg, rgba(200, 135, 116, 0.06), transparent 45%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 28%),
+    radial-gradient(circle at 14% 14%, rgba(37, 99, 235, 0.1), transparent 18%),
+    radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.08), transparent 18%),
+    radial-gradient(circle at 50% 82%, rgba(148, 163, 184, 0.08), transparent 24%);
   pointer-events: none;
   z-index: -1;
+}
+
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 88px 88px;
+  mask-image: radial-gradient(circle at center, black 48%, transparent 100%);
 }
 
 .mainContent {
   width: min(calc(100% - 2rem), var(--max-width));
   margin: 0 auto;
   display: grid;
-  gap: 5.5rem;
-  padding-bottom: 4rem;
+  gap: 6rem;
+  padding: 1.6rem 0 4rem;
 }
 
 @media (min-width: 768px) {
   .mainContent {
     width: min(calc(100% - 3rem), var(--max-width));
     gap: 7rem;
+    padding-top: 2rem;
   }
 }

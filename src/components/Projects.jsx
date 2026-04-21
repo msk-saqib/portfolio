@@ -36,13 +36,22 @@ function Projects({ projects }) {
       </Reveal>
 
       <div className={styles.grid}>
-        {projects.map((project) => (
+        {projects.map((project, index) => (
           <Reveal key={project.title} className={styles.card}>
             <div className={styles.cardTop}>
-              <p className={styles.projectType}>Featured Build</p>
+              <div>
+                <p className={styles.projectType}>{project.category}</p>
+                <span className={styles.projectIndex}>
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+              </div>
+              <span className={styles.projectYear}>{project.year}</span>
+            </div>
+            <div className={styles.cardBody}>
               <h3>{project.title}</h3>
             </div>
             <p className={styles.description}>{project.description}</p>
+            <p className={styles.impact}>{project.impact}</p>
             <div className={styles.tags}>
               {project.stack.map((item) => (
                 <span key={item}>{item}</span>
@@ -60,6 +69,7 @@ function Projects({ projects }) {
                     className={styles.iconLink}
                   >
                     <GithubIcon />
+                    <span>{project.githubLabel || 'Source'}</span>
                   </a>
                 )}
                 {project.demo && (
@@ -72,6 +82,7 @@ function Projects({ projects }) {
                     className={styles.iconLink}
                   >
                     <ExternalLinkIcon />
+                    <span>{project.demoLabel || 'Live Demo'}</span>
                   </a>
                 )}
               </div>

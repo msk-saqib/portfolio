@@ -17,7 +17,10 @@ function Skills({ skillGroups }) {
         {skillGroups.map((group) => (
           <Reveal key={group.title} className={styles.group}>
             <div className={styles.groupHeader}>
-              <h3>{group.title}</h3>
+              <div>
+                <p className={styles.groupEyebrow}>Capability</p>
+                <h3>{group.title}</h3>
+              </div>
               <span>{group.skills.length} skills</span>
             </div>
             <div className={styles.skillList}>

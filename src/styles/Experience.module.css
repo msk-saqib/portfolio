@@ -1,6 +1,6 @@
 .experience {
   display: grid;
-  gap: 2rem;
+  gap: 2.4rem;
 }
 
 .timeline {
@@ -36,19 +36,25 @@
 }
 
 .content {
-  padding: 1.4rem;
-  border-radius: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 1.7rem;
   background: var(--surface);
   border: 1px solid var(--surface-border);
   box-shadow: var(--shadow);
 }
 
 .period {
-  font-family: Arial, sans-serif;
   color: var(--accent);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.titleRow {
+  display: grid;
+  gap: 0.2rem;
+  margin-top: 0.8rem;
 }
 
 .content h3,
@@ -58,13 +64,11 @@
 }
 
 .content h3 {
-  margin-top: 0.7rem;
+  font-size: 2rem;
 }
 
 .content h4 {
-  margin-top: 0.35rem;
   color: var(--muted);
-  font-family: Arial, sans-serif;
   font-weight: 500;
 }
 
@@ -72,5 +76,4 @@
   margin-top: 0.9rem;
   color: var(--muted);
   line-height: 1.75;
-  font-family: Arial, sans-serif;
 }

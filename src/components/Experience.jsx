@@ -19,8 +19,10 @@ function Experience({ items }) {
             <div className={styles.marker} aria-hidden="true" />
             <div className={styles.content}>
               <span className={styles.period}>{item.period}</span>
-              <h3>{item.title}</h3>
-              <h4>{item.organization}</h4>
+              <div className={styles.titleRow}>
+                <h3>{item.title}</h3>
+                <h4>{item.organization}</h4>
+              </div>
               <p>{item.description}</p>
             </div>
           </Reveal>

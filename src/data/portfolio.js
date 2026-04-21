@@ -36,40 +36,60 @@ export const portfolioData = {
   projects: [
     {
       title: 'KICKS Admin Dashboard',
+      category: 'Platform Design',
+      year: '2026',
       description:
         'Contributed to the admin experience for KICKS, a sports facility management platform focused on scheduling, bookings, payments, customer management, and day-to-day operational workflows.',
+      impact:
+        'Shaped dense operational workflows into a cleaner dashboard experience for day-to-day business teams.',
       stack: ['React', 'Dashboard UI', 'Admin Panels', 'Product Development'],
       demo: 'https://admin.kicks.co/',
       demoLabel: 'Visit Platform',
     },
     {
       title: 'PDMICell App',
+      category: 'Product Experience',
+      year: '2025',
       description:
         'Worked on the frontend for the PDMICell web application, helping shape a responsive product interface and connected user flows for platform operations.',
+      impact:
+        'Focused on responsive flows and interface consistency so the product felt clear across user touchpoints.',
       stack: ['React', 'Frontend Development', 'Responsive UI', 'Web App'],
       demo: 'https://app.pdmicell.com/',
       demoLabel: 'Visit Platform',
     },
     {
       title: 'StarterSchool',
+      category: 'Marketplace Build',
+      year: '2025',
       description:
         'Worked on the development of an AI services marketplace using Next.js and React.js. The platform enables students to access AI services and resell them to end customers, with a strong focus on responsive UI development and frontend integration with backend APIs.',
+      impact:
+        'Built out responsive marketplace surfaces and stitched frontend journeys into backend-powered product flows.',
       stack: ['Next.js', 'React', 'JavaScript', 'API Integration'],
       demo: 'https://www.starterschool.com/',
       demoLabel: 'Visit Website',
     },
     {
       title: '1000Farmacie',
+      category: 'Ecommerce Health',
+      year: '2024',
       description:
         'Contributed to the frontend development of an e-commerce healthcare platform built with React.js and React Native. Implemented responsive product pages and reusable UI components for browsing and purchasing medical products, alongside a mobile app backed by Node.js and MySQL.',
+      impact:
+        'Helped scale a cross-platform commerce experience with reusable interface patterns and product browsing flows.',
       stack: ['React', 'React Native', 'Node.js', 'MySQL'],
       demo: 'https://www.1000farmacie.it/',
       demoLabel: 'Visit Website',
     },
     {
       title: 'PulseBoard Analytics',
+      category: 'SaaS Dashboard',
+      year: '2024',
       description:
         'A SaaS analytics dashboard with role-based access, streaming metrics, and customizable data views for marketing teams.',
+      impact:
+        'Designed around quick scanning, live metrics, and team-friendly control over how performance data is viewed.',
       stack: ['React', 'Node.js', 'PostgreSQL', 'Chart.js'],
       demo: 'https://pulseboard-demo.vercel.app',
     },

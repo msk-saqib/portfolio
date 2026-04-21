@@ -1,6 +1,6 @@
 .projects {
   display: grid;
-  gap: 2rem;
+  gap: 2.4rem;
 }
 
 .grid {
@@ -10,40 +10,70 @@
 
 .card {
   display: grid;
-  gap: 1.25rem;
-  padding: 1.6rem;
+  gap: 1.35rem;
+  padding: 1.75rem;
   border: 1px solid var(--surface-border);
-  border-radius: 1.75rem;
+  border-radius: 1.9rem;
   background: var(--surface);
   box-shadow: var(--shadow);
   transition:
     transform 180ms ease,
-    border-color 180ms ease;
+    border-color 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  border-color: rgba(200, 135, 116, 0.32);
+  border-color: rgba(37, 99, 235, 0.28);
+  box-shadow: 0 32px 70px rgba(15, 23, 42, 0.14);
 }
 
-.cardTop h3 {
-  margin: 0.35rem 0 0;
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cardBody h3 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 0.96;
 }
 
 .projectType {
   margin: 0;
   color: var(--accent);
-  letter-spacing: 0.14em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   font-size: 0.75rem;
-  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+
+.projectIndex {
+  display: inline-flex;
+  margin-top: 0.65rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.projectYear {
+  color: var(--muted);
+  font-size: 0.92rem;
+  white-space: nowrap;
 }
 
 .description {
   margin: 0;
+  color: var(--text);
+  line-height: 1.72;
+  font-size: 1rem;
+}
+
+.impact {
+  margin: 0;
   color: var(--muted);
-  line-height: 1.75;
-  font-family: Arial, sans-serif;
+  line-height: 1.72;
 }
 
 .tags {
@@ -53,10 +83,10 @@
 }
 
 .tags span {
-  padding: 0.55rem 0.75rem;
+  padding: 0.58rem 0.8rem;
   border-radius: 999px;
-  background: var(--accent-soft);
-  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, var(--accent-soft), transparent);
+  border: 1px solid var(--surface-border);
   font-size: 0.9rem;
 }
 
@@ -67,19 +97,22 @@
 }
 
 .iconLink {
-  width: 2.75rem;
-  height: 2.75rem;
+  min-height: 2.85rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.6rem;
   border: 1px solid var(--surface-border);
   border-radius: 999px;
   background: var(--surface-strong);
   color: var(--text);
+  padding: 0.72rem 1rem;
   transition:
     transform 180ms ease,
     border-color 180ms ease,
-    color 180ms ease;
+    color 180ms ease,
+    background 180ms ease;
+  cursor: pointer;
 }
 
 .iconLink svg {
@@ -87,15 +120,41 @@
   height: 1.1rem;
 }
 
+.iconLink span {
+  font-size: 0.92rem;
+}
+
 .iconLink:hover,
 .iconLink:focus-visible {
   color: var(--accent);
   transform: translateY(-2px);
-  border-color: rgba(200, 135, 116, 0.32);
+  border-color: rgba(37, 99, 235, 0.28);
 }
 
-@media (min-width: 800px) {
+@media (min-width: 960px) {
   .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .card {
+    grid-column: span 6;
+  }
+
+  .card:nth-child(3n + 1) {
+    grid-column: span 7;
+  }
+
+  .card:nth-child(3n + 2) {
+    grid-column: span 5;
+  }
+
+  .card:nth-child(3n) {
+    grid-column: span 12;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: start;
+  }
+
+  .card:nth-child(3n) .links {
+    justify-content: flex-end;
   }
 }

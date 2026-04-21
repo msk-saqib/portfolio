@@ -58,9 +58,13 @@ function App() {
       <div className={styles.backdrop} aria-hidden="true" />
       <Navbar links={navLinks} theme={theme} toggleTheme={toggleTheme} />
       <main className={styles.mainContent}>
-        <Hero hero={portfolioData.hero} />
-        <About about={portfolioData.about} />
+        <Hero
+          hero={portfolioData.hero}
+          projects={portfolioData.projects}
+          socialLinks={portfolioData.contact.socialLinks}
+        />
         <Projects projects={portfolioData.projects} />
+        <About about={portfolioData.about} />
         <Skills skillGroups={portfolioData.skillGroups} />
         <Experience items={portfolioData.experience} />
         <Contact

@@ -15,6 +15,7 @@ function About({ about }) {
 
       <div className={styles.grid}>
         <Reveal className={styles.card}>
+          <p className={styles.cardEyebrow}>Approach</p>
           <h3>Experience Snapshot</h3>
           <div className={styles.list}>
             {about.highlights.map((highlight) => (
@@ -24,6 +25,7 @@ function About({ about }) {
         </Reveal>
 
         <Reveal className={styles.card}>
+          <p className={styles.cardEyebrow}>Toolkit</p>
           <h3>Core Technologies</h3>
           <div className={styles.techGrid}>
             {about.technologies.map((technology) => (

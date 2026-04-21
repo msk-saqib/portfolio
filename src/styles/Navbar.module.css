@@ -1,9 +1,9 @@
 .navbar {
   position: sticky;
-  top: 0;
-  z-index: 10;
+  top: 0.8rem;
+  z-index: 20;
   width: min(calc(100% - 1rem), calc(var(--max-width) + 1rem));
-  margin: 1rem auto 0;
+  margin: 0 auto;
   padding: 0.9rem 1rem;
   display: flex;
   align-items: center;
@@ -12,7 +12,7 @@
   background: var(--bg-accent);
   backdrop-filter: blur(18px);
   border: 1px solid var(--surface-border);
-  border-radius: 1.35rem;
+  border-radius: 1.6rem;
   box-shadow: var(--shadow);
 }
 
@@ -27,17 +27,17 @@
   height: 2.45rem;
   display: grid;
   place-items: center;
-  border-radius: 50%;
+  border-radius: 0.9rem;
   background: linear-gradient(135deg, var(--accent), var(--accent-strong));
-  color: #fff8f2;
-  font-family: Arial, sans-serif;
+  color: var(--accent-contrast);
+  font-family: 'Bricolage Grotesque', sans-serif;
   font-weight: 700;
 }
 
 .brandLabel {
-  font-family: Arial, sans-serif;
   font-size: 0.95rem;
-  color: var(--muted);
+  color: var(--text);
+  font-weight: 600;
 }
 
 .menuButton {
@@ -81,14 +81,26 @@
 }
 
 .navLinks a {
-  font-family: Arial, sans-serif;
   color: var(--muted);
-  transition: color 180ms ease;
+  transition:
+    color 180ms ease,
+    transform 180ms ease,
+    background 180ms ease;
+  cursor: pointer;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
 }
 
 .navLinks a:hover,
+.navLinks a:focus-visible,
 .resumeLink {
   color: var(--text);
+}
+
+.navLinks a:hover,
+.navLinks a:focus-visible {
+  transform: translateY(-1px);
+  background: var(--accent-soft);
 }
 
 @media (min-width: 900px) {
@@ -106,5 +118,6 @@
     padding: 0;
     border: 0;
     box-shadow: none;
+    gap: 0.15rem;
   }
 }
