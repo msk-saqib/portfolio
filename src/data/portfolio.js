@@ -125,23 +125,37 @@ export const portfolioData = {
   ],
   experience: [
     {
-      title: 'Senior Frontend Developer',
-      organization: 'Nova Labs',
-      period: '2024 - Present',
+      title: 'Full Stack Engineer',
+      organization: 'TexvnX',
+      period: 'April 2025 - Present',
       description:
-        'Led UI architecture for a multi-product platform, improved Lighthouse performance, and mentored junior developers on component design.',
+        'Building full stack web applications with a focus on clean architecture, scalable APIs, and polished frontend experiences.',
     },
     {
-      title: 'Full Stack Developer',
-      organization: 'PixelCraft Studio',
-      period: '2022 - 2024',
+      title: 'React & React Native Developer',
+      organization: 'Activex Solutions',
+      period: 'September 2023 - February 2026',
       description:
-        'Delivered client-facing applications with React and Node.js, designed APIs, and collaborated closely with product and design teams.',
+        'Developed cross-platform interfaces using React and React Native, delivering responsive web and mobile experiences for client products.',
+    },
+    {
+      title: 'Full Stack Engineer',
+      organization: 'Nexbash',
+      period: 'November 2021 - October 2022',
+      description:
+        'Worked across the stack to build and maintain web applications, integrating frontend interfaces with backend services and databases.',
+    },
+    {
+      title: 'Junior Developer',
+      organization: 'ZAAG SYSTEMS',
+      period: 'August 2021 - November 2021',
+      description:
+        'Contributed to development tasks and gained hands-on experience with real-world software projects and team workflows.',
     },
     {
       title: 'B.S. Computer Science',
-      organization: 'University Name',
-      period: '2018 - 2022',
+      organization: 'University',
+      period: '',
       description:
         'Studied software engineering, algorithms, database systems, and human-centered interface design.',
     },

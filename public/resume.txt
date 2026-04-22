@@ -18,8 +18,10 @@ SKILLS
 - Git / Figma / Vite
 
 EXPERIENCE
-- Senior Frontend Developer, Nova Labs
-- Full Stack Developer, PixelCraft Studio
+- Full Stack Engineer, TexvnX (April 2025 - Present)
+- React & React Native Developer, Activex Solutions (September 2023 - February 2026)
+- Full Stack Engineer, Nexbash (November 2021 - October 2022)
+- Junior Developer, ZAAG SYSTEMS (August 2021 - November 2021)
 
 EDUCATION
 - B.S. in Computer Science
